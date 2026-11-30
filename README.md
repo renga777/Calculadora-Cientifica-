@@ -1,7 +1,3 @@
-# Calculadora-Cientifica
-Projeto A3 - Calculadora Cientifica 
-
-
 # ⚡ Zero 1 — Calculadora Científica Web
 
 Uma calculadora científica completa, com múltiplas ferramentas matemáticas, tema dark e interface moderna. Funciona 100% offline, sem dependências externas.
@@ -124,4 +120,3 @@ zero1-calculadora/
 ## 📄 Licença
 
 MIT — fique à vontade para usar, modificar e distribuir.
-
